@@ -1,0 +1,158 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.login-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;  
+  width: 80%; 
+  max-width: 1200px;
+  background: #ffffff;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 20px;
+  height: 70vh;
+}
+
+
+.login-image {
+  flex: 1;  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.login-image img {
+  max-width: 100%;  
+  height: auto;
+  border-radius: 10px;
+  object-fit: contain;  
+}
+
+
+.login-page {
+  flex: 1.2;  
+  padding: 40px;
+  text-align: center;
+}
+
+
+h2 {
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 28px;  
+  text-align: centre;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+
+/* Input Fields */
+.input-field {
+  width: 100%;
+  padding: 12px;
+  margin: 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  box-sizing: border-box;
+  transition: border 0.3s;
+}
+
+.input-field:focus {
+  border-color: #007bff;  /* Blue border on focus */
+  outline: none;
+}
+
+/* Login Button */
+.login-btn {
+  width: 100%;
+  background-color: #007bff;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background-color 0.3s;
+}
+
+.login-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Forgot Password */
+.forgot-password {
+  display: block;
+  margin-top: 15px;
+  color: #007bff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+/* Signup Text */
+.signup-text {
+  margin-top: 25px;
+  font-size: 14px;
+  color: #555;
+}
+
+.signup-text a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.signup-text a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .login-wrapper {
+    flex-direction: column;  /* Stack the form and image vertically */
+    width: 90%;
+  }
+
+  .login-image {
+    width: 100%;
+    flex: none;
+    margin-bottom: 20px; /* Add some space between image and form */
+  }
+
+  .login-image img {
+    max-width: 200px; /* Smaller image size on mobile */
+    height: auto;
+  }
+
+  .login-page {
+    width: 100%;
+    padding: 20px;
+  }
+
+  h2 {
+    font-size: 24px;  /* Slightly smaller title on mobile */
+  }
+
+  .subtitle {
+    font-size: 14px;  /* Smaller subtitle */
+  }
+}
